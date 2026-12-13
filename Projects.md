@@ -34,7 +34,7 @@ clockwork-youtubeId: bzvUjgrWFhQ
 
 {% include video_embed.html id=page.clockwork-youtubeId %}
 
-## Gladius - Unpublished (2022-2023)
+## Imperium Romanum II - Releasing in 2027
 
 {% include video_embed.html id=page.gladius-youtubeId %}
 
